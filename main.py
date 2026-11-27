@@ -28,8 +28,8 @@ AGE_EXIT_SLOTS = 90                    # stale holds recycle the slot
 MIN_AGE_SLOTS = 6                      # give a fresh buy a few slots before TP/SL checks
 BUY_SLIPPAGE_BPS = 1_200
 SELL_SLIPPAGE_BPS = 2_500
-MIN_TRADES_TO_ENTER = 8                # need real activity before we trust the momentum read
-MIN_MARKUP_NUM = 112                   # quote reserves at least 12% above the create-time level
+MIN_TRADES_TO_ENTER = 10               # need real activity before we trust the momentum read
+MIN_MARKUP_NUM = 115                   # quote reserves at least 15% above the create-time level
 MIN_MARKUP_DEN = 100
 
 # mint -> entry info: {"cost": cost_lamports, "tokens": token_amount, "entry_slot": slot, "order_id": slot}
