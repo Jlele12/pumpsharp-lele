@@ -17,19 +17,19 @@ import makefun_bot  # noqa: E402
 
 LPS = makefun_bot.LAMPORTS_PER_SOL
 
-STAKE_LAMPORTS = 20_000_000            # 0.02 SOL per coin: meets the 0.01 SOL round-trip bar, small enough
-# to keep per-coin risk at ~0.2% of capital.
+STAKE_LAMPORTS = 25_000_000            # 0.025 SOL per coin: meets the 0.01 SOL round-trip bar, small enough
+# to keep per-coin risk at ~0.25% of capital.
 MAX_OPEN = 5
-TAKE_PROFIT_NUM = 105                  # mark value >= cost * 1.05 -> sell
+TAKE_PROFIT_NUM = 104                  # mark value >= cost * 1.04 -> sell
 TAKE_PROFIT_DEN = 100
-STOP_LOSS_NUM = 92                     # mark value <= cost * 0.92 -> sell
+STOP_LOSS_NUM = 95                     # mark value <= cost * 0.95 -> sell
 STOP_LOSS_DEN = 100
-AGE_EXIT_SLOTS = 120                   # stale holds recycle the slot
-MIN_AGE_SLOTS = 8                      # give a fresh buy a few slots before TP/SL checks
+AGE_EXIT_SLOTS = 60                    # stale holds recycle the slot
+MIN_AGE_SLOTS = 6                      # give a fresh buy a few slots before TP/SL checks
 BUY_SLIPPAGE_BPS = 1_200
 SELL_SLIPPAGE_BPS = 2_500
-MIN_TRADES_TO_ENTER = 3                # need some activity before we trust the momentum read
-MIN_MARKUP_NUM = 103                   # quote reserves at least 3% above the create-time level
+MIN_TRADES_TO_ENTER = 6                # need real activity before we trust the momentum read
+MIN_MARKUP_NUM = 108                   # quote reserves at least 8% above the create-time level
 MIN_MARKUP_DEN = 100
 
 # mint -> entry info: {"cost": cost_lamports, "tokens": token_amount, "entry_slot": slot, "order_id": slot}
